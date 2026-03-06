@@ -1,6 +1,6 @@
 ---
-name: QELT RWA Oracle
-description: Fetch real-world asset (RWA) data and proof-of-reserve status from the QXMP Oracle — managing $1.1 trillion in certified in-ground mining assets on the QELT blockchain. Use when asked about tokenized assets, reserve proofs, asset valuations, QXMP portfolio stats, or proof freshness. No API key required.
+name: QXMP Oracle
+description: Fetch real-world asset (RWA) data and proof-of-reserve status from the QXMP Oracle — managing $1.17 trillion in certified in-ground mining assets on the QELT blockchain. Use when asked about tokenized assets, reserve proofs, asset valuations, QXMP portfolio stats, or proof freshness. No API key required.
 read_when:
   - Fetching QXMP tokenized asset data or valuations
   - Checking proof-of-reserve status for mining assets
@@ -9,12 +9,12 @@ read_when:
   - Looking up asset details by QXMP asset code
 homepage: https://qxmp.ai
 metadata: {"clawdbot":{"emoji":"🏦","requires":{"bins":["curl"]}}}
-allowed-tools: Bash(qelt-rwa-oracle:*)
+allowed-tools: Bash(qxmp-oracle:*)
 ---
 
 # QXMP Oracle Skill (RWA Proof-of-Reserve)
 
-The QXMP Oracle is a custom oracle infrastructure (not Chainlink or RedStone) providing cryptographically verified real-world asset data on the QELT blockchain. It manages **12 tokenized mining projects** worth approximately **$1.1 trillion USD**.
+The QXMP Oracle is a custom oracle infrastructure (not Chainlink or RedStone) providing cryptographically verified real-world asset data on the QELT blockchain. It manages **12 tokenized mining projects** worth **$1.17 trillion USD** in certified in-ground mining assets — all on-chain.
 
 **API Base URL:** `https://api.qxmp.ai/api/v1/rwa`
 **Auth:** None required — fully public API
